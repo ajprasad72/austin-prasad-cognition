@@ -1,0 +1,20 @@
+---
+import { siteConfig } from "../config";
+const { closedLogos } = siteConfig;
+---
+
+<section id="logos" class="px-8 sm:px-12 md:px-16 lg:px-24 py-12 md:py-16 border-b border-gray-200">
+  <p class="text-sm font-mono uppercase tracking-widest text-gray-500 mb-6">
+    {closedLogos.heading}
+  </p>
+  <ul class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+    {
+      closedLogos.items.map((item) => (
+        <li class="flex items-center gap-3 px-3 py-3 bg-white rounded-xl border border-gray-200 transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
+          <img src={item.logo} alt="" width="32" height="32" loading="lazy" class="w-8 h-8 rounded-md object-contain flex-shrink-0" />
+          <span class="text-sm font-semibold text-gray-800 leading-tight">{item.name}</span>
+        </li>
+      ))
+    }
+  </ul>
+</section>
