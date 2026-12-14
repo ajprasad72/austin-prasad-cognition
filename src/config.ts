@@ -4,6 +4,7 @@ export const siteConfig = {
   description:
     "Austin Prasad: a top-ranked enterprise seller and former VP of Revenue who has commercialized AI-native developer infrastructure, making the case for Accounts Director, Majors at Cognition.",
   accentColor: "#0f766e",
+  photo: "/austin.jpg",
   hero: {
     eyebrow: "Accounts Director, Majors · Cognition",
     tagline:
