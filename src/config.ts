@@ -188,5 +188,41 @@ export const siteConfig = {
       dateRange: "2016",
       achievements: ["3.73 GPA", "Dean's List"],
     },
+    {
+      school: "SaaSy Sales Leadership",
+      degree: "SaaSy Sales Leadership",
+      dateRange: "Apr 2022",
+      achievements: [],
+    },
+    {
+      school: "JB Sales",
+      degree: "Filling the Funnel Training",
+      dateRange: "Mar 2022",
+      achievements: [],
+    },
+    {
+      school: "JB Sales",
+      degree: "Driving to Close",
+      dateRange: "Jan 2021",
+      achievements: [],
+    },
+    {
+      school: "Sales Gravy",
+      degree: "Sales Bootcamp: Outbound",
+      dateRange: "Jan 2019",
+      achievements: [],
+    },
+    {
+      school: "Sandler Seattle",
+      degree: "Sandler Sales Training Bootcamp",
+      dateRange: "Aug 2013",
+      achievements: [],
+    },
+    {
+      school: "Dale Carnegie Training",
+      degree: "Dale Carnegie Sales Training",
+      dateRange: "",
+      achievements: [],
+    },
   ],
 };
