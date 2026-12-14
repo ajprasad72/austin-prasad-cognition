@@ -1,10 +1,12 @@
+const asset = (path: string) => `${import.meta.env.BASE_URL.replace(/\/$/, "")}${path}`;
+
 export const siteConfig = {
   name: "Austin Prasad",
   title: "Why I'd be a great Accounts Director, Majors at Cognition",
   description:
     "Austin Prasad: a top-ranked enterprise seller and former VP of Revenue who has commercialized AI-native developer infrastructure, making the case for Accounts Director, Majors at Cognition.",
   accentColor: "#0f766e",
-  photo: "/austin.jpg",
+  photo: asset("/austin.jpg"),
   hero: {
     eyebrow: "Accounts Director, Majors · Cognition",
     tagline:
@@ -22,24 +24,24 @@ export const siteConfig = {
   closedLogos: {
     heading: "Logos I've closed",
     items: [
-      { name: "Capital One", logo: "/logos/capitalone.png" },
-      { name: "Blackstone", logo: "/logos/blackstone.png" },
-      { name: "BNY", logo: "/logos/bny.png" },
-      { name: "Ally Bank", logo: "/logos/ally.png" },
-      { name: "Chime", logo: "/logos/chime.png" },
-      { name: "WaFd Bank", logo: "/logos/wafdbank.png" },
-      { name: "Hargreaves Lansdown", logo: "/logos/hl.png" },
-      { name: "Rothesay", logo: "/logos/rothesay.png" },
-      { name: "Clearcover", logo: "/logos/clearcover.png" },
-      { name: "SentinelOne", logo: "/logos/sentinelone.png" },
-      { name: "JFrog", logo: "/logos/jfrog.png" },
-      { name: "Vanta", logo: "/logos/vanta.png" },
-      { name: "Roblox", logo: "/logos/roblox.png" },
-      { name: "Squarespace", logo: "/logos/squarespace.png" },
-      { name: "Pearson", logo: "/logos/pearson.png" },
-      { name: "MasterControl", logo: "/logos/mastercontrol.png" },
-      { name: "EquipmentShare", logo: "/logos/equipmentshare.png" },
-      { name: "Barstool Sports", logo: "/logos/barstoolsports.png" },
+      { name: "Capital One", logo: asset("/logos/capitalone.png") },
+      { name: "Blackstone", logo: asset("/logos/blackstone.png") },
+      { name: "BNY", logo: asset("/logos/bny.png") },
+      { name: "Ally Bank", logo: asset("/logos/ally.png") },
+      { name: "Chime", logo: asset("/logos/chime.png") },
+      { name: "WaFd Bank", logo: asset("/logos/wafdbank.png") },
+      { name: "Hargreaves Lansdown", logo: asset("/logos/hl.png") },
+      { name: "Rothesay", logo: asset("/logos/rothesay.png") },
+      { name: "Clearcover", logo: asset("/logos/clearcover.png") },
+      { name: "SentinelOne", logo: asset("/logos/sentinelone.png") },
+      { name: "JFrog", logo: asset("/logos/jfrog.png") },
+      { name: "Vanta", logo: asset("/logos/vanta.png") },
+      { name: "Roblox", logo: asset("/logos/roblox.png") },
+      { name: "Squarespace", logo: asset("/logos/squarespace.png") },
+      { name: "Pearson", logo: asset("/logos/pearson.png") },
+      { name: "MasterControl", logo: asset("/logos/mastercontrol.png") },
+      { name: "EquipmentShare", logo: asset("/logos/equipmentshare.png") },
+      { name: "Barstool Sports", logo: asset("/logos/barstoolsports.png") },
     ],
   },
   aboutMe:
