@@ -1,0 +1,36 @@
+---
+import { siteConfig } from "../config";
+const { playbook } = siteConfig;
+---
+
+<section id="playbook" class="p-8 sm:p-12 md:p-16 lg:p-24 bg-gray-50">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+    <div class="lg:col-span-4">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">
+        {playbook.heading}
+      </h2>
+      <div class="w-[75px] h-[5px] mt-2 rounded-full" style={`background-color: ${siteConfig.accentColor}`} />
+    </div>
+    <div class="lg:col-span-8">
+      <p class="text-lg sm:text-xl text-gray-600 leading-relaxed mb-8">{playbook.intro}</p>
+      <ol class="space-y-4">
+        {
+          playbook.steps.map((step, index) => (
+            <li class="flex gap-4 sm:gap-6 p-4 sm:p-6 bg-white rounded-xl border border-gray-200">
+              <span class="text-sm font-mono pt-1" style={`color: ${siteConfig.accentColor}`}>
+                0{index + 1}
+              </span>
+              <div>
+                <div class="flex flex-wrap items-baseline gap-x-3">
+                  <h3 class="text-lg sm:text-xl font-bold text-gray-900">{step.phase}</h3>
+                  <span class="text-xs sm:text-sm text-gray-500">{step.timing}</span>
+                </div>
+                <p class="mt-1 text-sm sm:text-base text-gray-600 leading-relaxed">{step.detail}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </div>
+</section>

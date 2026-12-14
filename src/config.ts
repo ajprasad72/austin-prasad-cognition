@@ -1,92 +1,166 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
-  accentColor: "#1d4ed8",
-  social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+  name: "Austin Prasad",
+  title: "Why I'd be a great Accounts Director, Majors at Cognition",
+  description:
+    "Austin Prasad: a top-ranked enterprise seller and former VP of Revenue who has commercialized AI-native developer infrastructure, making the case for Accounts Director, Majors at Cognition.",
+  accentColor: "#0f766e",
+  hero: {
+    eyebrow: "Accounts Director, Majors · Cognition",
+    tagline:
+      "I build revenue engines for AI-native developer platforms and win the Fortune 500 accounts that move a company's valuation.",
   },
+  social: {
+    linkedin: "https://www.linkedin.com/in/austin-prasad/",
+  },
+  stats: [
+    { value: "59x", label: "Enterprise revenue growth at Ona, from low six figures to eight figures" },
+    { value: "278%", label: "Average quota attainment as strongDM's founding enterprise AE" },
+    { value: "#1", label: "AE companywide at strongDM and Mid-Market AE in the US at Zenefits" },
+    { value: "OpenAI", label: "Fortune 500 portfolio I built helped drive Ona's acquisition" },
+  ],
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "I build revenue engines and the people who run them. For the last five years I've sold developer infrastructure to the engineering, DevOps, security and SRE leaders who decide how software gets built at the world's largest companies. At Ona (formerly Gitpod) I helped grow enterprise revenue 59x, from one enterprise customer and no repeatable process to eight figures, and built a Fortune 500 portfolio that helped lead to the company's acquisition by OpenAI. Cognition is building the AI software engineer for the entire SDLC. Majors accounts need someone who can turn that vision into governed, measurable production deployments, and I've spent my career doing exactly that.",
+  skills: [
+    "Fortune 500 / Majors selling",
+    "AI-native developer platforms",
+    "Cloud development environments",
+    "Infrastructure access & security",
+    "Technical proofs of value",
+    "Mutual action plans",
+    "Executive business cases",
+    "Multi-threading eng, security & procurement",
+    "Founder-stage GTM",
+    "Building sales & CS teams",
+  ],
+  whySection: {
+    heading: "Why Cognition",
+    intro:
+      "The Majors role means landing and expanding the largest, most complex enterprises, where an AI engineer has to clear security, prove ROI and scale across thousands of developers. Here's how my background maps to that.",
+  },
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "I've already sold the category Devin is redefining",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "At Ona I commercialized AI-native software development infrastructure and secure cloud development environments, the same isolated, per-task machines that make cloud agents safe for the enterprise. I can talk credibly about agent sandboxing, scoped credentials and egress controls because I've sold them.",
+      skills: ["Cloud agents", "Secure environments", "Developer platforms"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "I win the Fortune 500, not just pilots",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "I built a strategic portfolio of Fortune 500 accounts at Ona and closed the largest partnership in strongDM's history with a Fortune 100 fintech. Majors deals are won by multi-threading engineering, security, procurement and the C-suite, and that's how I sell.",
+      skills: ["Fortune 100 / 500", "Multi-threading", "Enterprise negotiation"],
     },
     {
-      name: "ExtensionKit",
+      name: "I sell to the buyers Devin needs to win",
       description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "My buyers have always been VPs of Engineering, platform and DevEx leaders, CISOs and SRE teams. I know how to run technical discovery, align on governance and IP protection, and turn a skeptical security review into a sponsor.",
+      skills: ["Technical discovery", "InfoSec", "Executive alignment"],
+    },
+    {
+      name: "I sell outcomes and measure them",
+      description:
+        "Cognition optimizes for impact, not usage. I run proofs of value with mutual action plans and pre-agreed success criteria (accepted tasks, cycle time, engineer hours returned) so the executive readout is the signature event and production legal is ready on the same day.",
+      skills: ["Proofs of value", "Mutual action plans", "ROI business cases"],
+    },
+    {
+      name: "I perform at founder speed",
+      description:
+        "I was the first AE at strongDM, built Ona's worldwide sales and customer success alongside the CEO and founders, and helped lead the company through a sale valued at hundreds of millions of dollars. I'm comfortable with ambiguity, intensity and an ambitious bar.",
+      skills: ["0→1 GTM", "Founder partnership", "Ownership"],
     },
   ],
+  playbook: {
+    heading: "How I'd run a Major",
+    intro:
+      "A sample motion based on an account plan I built for Micron from its public 10-K and hiring signals: prove value, set up governance, then scale.",
+    steps: [
+      {
+        phase: "Discovery",
+        timing: "Weeks 0–2",
+        detail:
+          "Map engineering orgs to delegable work (developer platforms, storage firmware, validation, infrastructure). Find the sponsor, the security owner and the initiative most limited by engineering capacity.",
+      },
+      {
+        phase: "Align",
+        timing: "Weeks 1–2",
+        detail:
+          "Agree on approved repos, a baseline and success criteria. Map the customer's disclosed AI risks (IP, cybersecurity, incorrect outputs) to Devin's isolation, access controls and human review.",
+      },
+      {
+        phase: "Validate",
+        timing: "Weeks 3–6",
+        detail:
+          "Run real backlog tasks with DeepWiki, Devin Cloud, Devin Review and Automations. Hold weekly check-ins and a mid-point review with an FDE partner. Run MSA and production legal in parallel.",
+      },
+      {
+        phase: "Measure",
+        timing: "Weeks 7–8",
+        detail:
+          "Present an executive readout on accepted work, cycle time, review effort and cost per task, plus a business case built on engineer hours returned.",
+      },
+      {
+        phase: "Expand",
+        timing: "Next quarter",
+        detail:
+          "Extend proven workflows to adjacent orgs, standardize governance and turn the first team's wins into an enterprise-wide rollout.",
+      },
+    ],
+  },
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "Ona (formerly Gitpod) · Acquired by OpenAI",
+      title: "VP of Revenue",
+      dateRange: "Oct 2024 – Aug 2026",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+        "105% average quota attainment; 59x enterprise revenue growth from low six figures to eight figures. Built worldwide sales and customer success alongside the CEO and founders.",
+        "Built a strategic portfolio of Fortune 500 accounts that helped drive Ona's acquisition by OpenAI; helped lead the sale of the company in a transaction valued at hundreds of millions of dollars.",
+        "Commercialized AI-native software development infrastructure and cloud development environments for enterprise engineering and security stakeholders through technical proofs of value and mutual action plans.",
       ],
     },
     {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
+      company: "strongDM",
+      title: "Regional Vice President, Sales, West",
+      dateRange: "Jan 2022 – Mar 2023",
       bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
+        "Highest-performing sales team by quota attainment. Led six remote AEs against a multimillion-dollar annual quota; averaged 75% team attainment.",
       ],
     },
     {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
+      company: "strongDM",
+      title: "Founding Enterprise Account Executive",
+      dateRange: "Jan 2021 – Jan 2022",
       bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "#1 Account Executive companywide; 278% average quota attainment. First AE; built the sales process alongside founders and leadership.",
+        "Closed the largest partnership in company history with a Fortune 100 fintech company; sold infrastructure access and security to engineering, DevOps, security and SRE teams.",
       ],
+    },
+    {
+      company: "Zenefits",
+      title: "Account Executive, Mid-Market",
+      dateRange: "Oct 2019 – Jan 2021",
+      bullets: ["#1 Mid-Market AE in the US, FY2020; 131% average quota attainment."],
+    },
+    {
+      company: "Indeed",
+      title: "Account Executive",
+      dateRange: "Jul 2018 – Oct 2019",
+      bullets: [
+        "One of the company's top-performing reps; 142% annual quota attainment. Exceeded every assigned quota, helped hundreds of businesses hire and supported sales-floor training.",
+      ],
+    },
+    {
+      company: "Hargis Engineers · Greater Renton Chamber of Commerce",
+      title: "Marketing Procurement Specialist · Sales & Marketing",
+      dateRange: "May 2014 – Jul 2018",
+      bullets: [],
     },
   ],
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
-      achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
-      ],
-    },
-    {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
-      achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
-      ],
+      school: "University of Washington",
+      degree: "Bachelor's degree",
+      dateRange: "2016",
+      achievements: ["3.73 GPA", "Dean's List"],
     },
   ],
 };
