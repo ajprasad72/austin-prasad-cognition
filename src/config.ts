@@ -95,43 +95,6 @@ export const siteConfig = {
       skills: ["0→1 GTM", "Founder partnership", "Ownership"],
     },
   ],
-  playbook: {
-    heading: "How I'd run a Major",
-    intro:
-      "A sample motion based on an account plan I built for Micron from its public 10-K and hiring signals: prove value, set up governance, then scale.",
-    steps: [
-      {
-        phase: "Discovery",
-        timing: "Weeks 0–2",
-        detail:
-          "Map engineering orgs to delegable work (developer platforms, storage firmware, validation, infrastructure). Find the sponsor, the security owner and the initiative most limited by engineering capacity.",
-      },
-      {
-        phase: "Align",
-        timing: "Weeks 1–2",
-        detail:
-          "Agree on approved repos, a baseline and success criteria. Map the customer's disclosed AI risks (IP, cybersecurity, incorrect outputs) to Devin's isolation, access controls and human review.",
-      },
-      {
-        phase: "Validate",
-        timing: "Weeks 3–6",
-        detail:
-          "Run real backlog tasks with DeepWiki, Devin Cloud, Devin Review and Automations. Hold weekly check-ins and a mid-point review with an FDE partner. Run MSA and production legal in parallel.",
-      },
-      {
-        phase: "Measure",
-        timing: "Weeks 7–8",
-        detail:
-          "Present an executive readout on accepted work, cycle time, review effort and cost per task, plus a business case built on engineer hours returned.",
-      },
-      {
-        phase: "Expand",
-        timing: "Next quarter",
-        detail:
-          "Extend proven workflows to adjacent orgs, standardize governance and turn the first team's wins into an enterprise-wide rollout.",
-      },
-    ],
-  },
   experience: [
     {
       company: "Ona (formerly Gitpod) · Acquired by OpenAI",
