@@ -65,6 +65,12 @@ export const siteConfig = {
   },
   projects: [
     {
+      name: "I want to be challenged by Cognition's intensity",
+      description:
+        "Cognition is creating and leading the AI software engineering category, and it's the number one place I want to be. I want a culture whose pace, intensity and standard for impact push me to do the best work of my career.",
+      skills: ["Category leadership", "Intensity", "High standards"],
+    },
+    {
       name: "I've already sold the category Devin is redefining",
       description:
         "At Ona I commercialized AI-native software development infrastructure and secure cloud development environments, the same isolated, per-task machines that make cloud agents safe for the enterprise. I can talk credibly about agent sandboxing, scoped credentials and egress controls because I've sold them.",
@@ -73,14 +79,8 @@ export const siteConfig = {
     {
       name: "I win the Fortune 500, not just pilots",
       description:
-        "I built a strategic portfolio of Fortune 500 accounts at Ona and closed the largest partnership in strongDM's history with a Fortune 100 fintech. Majors deals are won by multi-threading engineering, security, procurement and the C-suite, and that's how I sell.",
-      skills: ["Fortune 100 / 500", "Multi-threading", "Enterprise negotiation"],
-    },
-    {
-      name: "I sell to the buyers Devin needs to win",
-      description:
-        "My buyers have always been VPs of Engineering, platform and DevEx leaders, CISOs and SRE teams. I know how to run technical discovery, align on governance and IP protection, and turn a skeptical security review into a sponsor.",
-      skills: ["Technical discovery", "InfoSec", "Executive alignment"],
+        "I built a strategic portfolio of Fortune 500 accounts at Ona and closed the largest partnership in strongDM's history with a Fortune 100 fintech. I know how to win VPs of Engineering, platform and DevEx leaders, CISOs and SRE teams, then multi-thread security, procurement and the C-suite to turn technical validation into an enterprise commitment.",
+      skills: ["Fortune 100 / 500", "Technical buyers", "Enterprise negotiation"],
     },
     {
       name: "I sell outcomes and measure them",
