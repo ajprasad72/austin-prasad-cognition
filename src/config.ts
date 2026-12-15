@@ -10,7 +10,7 @@ export const siteConfig = {
   hero: {
     eyebrow: "Accounts Director, Majors · Cognition",
     tagline:
-      "I build revenue engines for AI-native developer platforms and win the Fortune 500 accounts that move a company's valuation.",
+      "I open and grow Pacific Northwest territories by turning highly technical AI products into measurable gains in how Fortune 500 companies build and deliver software.",
   },
   social: {
     linkedin: "https://www.linkedin.com/in/austin-prasad/",
@@ -45,7 +45,7 @@ export const siteConfig = {
     ],
   },
   aboutMe:
-    "I build revenue engines and the people who run them. For the last five years I've sold developer infrastructure to the engineering, DevOps, security and SRE leaders who decide how software gets built at the world's largest companies. At Ona (formerly Gitpod) I helped grow enterprise revenue 59x, from one enterprise customer and no repeatable process to eight figures, and built a Fortune 500 portfolio that helped lead to the company's acquisition by OpenAI. Cognition is building the AI software engineer for the entire SDLC. Majors accounts need someone who can turn that vision into governed, measurable production deployments, and I've spent my career doing exactly that.",
+    "I'm an individual contributor who creates demand, earns credibility in highly technical AI-native environments and carries complex enterprise opportunities from first conversation through close. I know how to build territory across Washington, Oregon and Idaho, opening doors with engineering, DevOps, security and SRE leaders and connecting new technology to the outcomes executives care about. At Ona (formerly Gitpod), I helped grow enterprise revenue 59x and built a Fortune 500 portfolio that contributed to the company's acquisition by OpenAI. At Cognition, I'd bring that same hands-on outbound discipline to help major companies improve how they build, ship and maintain software with AI.",
   skills: [
     "Fortune 500 / Majors selling",
     "AI-native developer platforms",
